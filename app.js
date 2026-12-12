@@ -107,6 +107,8 @@ playButton.addEventListener("click", async () => {
 tempoSlider.addEventListener("input", (event) => updateTempo(event.target.value));
 document.querySelector("#tempo-down").addEventListener("click", () => updateTempo(bpm - 1));
 document.querySelector("#tempo-up").addEventListener("click", () => updateTempo(bpm + 1));
+document.querySelector("#tempo-down-10").addEventListener("click", () => updateTempo(bpm - 10));
+document.querySelector("#tempo-up-10").addEventListener("click", () => updateTempo(bpm + 10));
 
 document.querySelector("#meter-down").addEventListener("click", () => {
   beatsPerBar = Math.max(1, beatsPerBar - 1);

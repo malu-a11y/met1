@@ -1,0 +1,20 @@
+{
+  "name": "メトロノーム",
+  "short_name": "メトロノーム",
+  "description": "オフラインでも使えるシンプルなメトロノーム",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101511",
+  "theme_color": "#101511",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

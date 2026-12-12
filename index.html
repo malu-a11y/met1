@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#101511">
+    <meta name="description" content="オフラインでも使えるシンプルなメトロノーム">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <title>メトロノーム</title>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">♩</span>
+          <span>METRONOME</span>
+        </div>
+        <span class="offline-label"><span class="status-dot"></span>オフライン対応</span>
+      </header>
+
+      <section class="metronome" aria-label="メトロノーム">
+        <p class="eyebrow">KEEP YOUR TEMPO</p>
+        <div class="beat-indicators" id="beat-indicators" aria-label="拍子の位置"></div>
+        <div class="tempo-display">
+          <span class="tempo-number" id="tempo-number">120</span>
+          <span class="tempo-unit">BPM</span>
+        </div>
+        <div class="tempo-slider-wrap">
+          <span class="range-label">40</span>
+          <input id="tempo-slider" type="range" min="40" max="240" value="120" aria-label="テンポ（BPM）">
+          <span class="range-label">240</span>
+        </div>
+        <div class="tempo-adjust">
+          <button class="round-button" id="tempo-down" type="button" aria-label="テンポを1下げる">−</button>
+          <span class="adjust-hint">TEMPO</span>
+          <button class="round-button" id="tempo-up" type="button" aria-label="テンポを1上げる">＋</button>
+        </div>
+
+        <div class="controls">
+          <button class="tap-button" id="tap-button" type="button">
+            <span class="tap-icon" aria-hidden="true">⌁</span>
+            <span>TAP TEMPO</span>
+          </button>
+          <button class="play-button" id="play-button" type="button" aria-label="再生">
+            <span class="play-icon" aria-hidden="true"></span>
+            <span id="play-label">スタート</span>
+          </button>
+        </div>
+        <p class="play-status" id="play-status" aria-live="polite">準備完了</p>
+      </section>
+
+      <section class="settings-card" aria-labelledby="meter-heading">
+        <div class="settings-copy">
+          <span class="settings-icon" aria-hidden="true">⌗</span>
+          <div>
+            <h1 id="meter-heading">拍子</h1>
+            <p>1小節の拍数</p>
+          </div>
+        </div>
+        <div class="meter-control">
+          <button class="meter-button" id="meter-down" type="button" aria-label="拍子を減らす">−</button>
+          <span class="meter-value"><strong id="meter-value">4</strong><small>/ 4</small></span>
+          <button class="meter-button" id="meter-up" type="button" aria-label="拍子を増やす">＋</button>
+        </div>
+      </section>
+
+      <footer>画面を閉じても、テンポはあなたの中に。</footer>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

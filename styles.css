@@ -104,7 +104,7 @@ input[type="range"]::-moz-range-thumb { width: 11px; height: 11px; border: 3px s
 }
 .round-button:active, .meter-button:active { transform: scale(.93); }
 .round-button:hover, .step-button:hover, .meter-button:hover { border-color: #687653; background: #252e25; }
-.controls { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 3fr); gap: 8px; width: 100%; margin-top: 30px; }
+.controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1fr) minmax(0, 1fr); gap: 8px; width: 100%; margin-top: 30px; }
 .controls .round-button, .step-button { width: auto; min-width: 0; height: 58px; border-radius: 15px; }
 .controls .round-button { font-size: 40px; }
 .step-button { display: grid; place-items: center; border: 1px solid #333c34; color: #e8ede5; background: #1b221c; font-size: 20px; font-weight: 700; cursor: pointer; transition: background .15s, border-color .15s, transform .1s; }
